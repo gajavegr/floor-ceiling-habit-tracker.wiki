@@ -1,0 +1,1 @@
+1. It is annoying to not know whether my daily habits contribute to my overall progress of achieving a goal
